@@ -13,3 +13,6 @@ PZEM004T v3 has a serial UART that works with 5V, to allow the communication to 
 * Project Board 400 points (I recommend using 2 board)
 
 ## Connection and Mounting:
+
+![sketch](https://user-images.githubusercontent.com/38515985/78501656-b0937c00-7786-11ea-9582-a35ccb7467ad.PNG)
+
