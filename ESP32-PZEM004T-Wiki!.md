@@ -1,4 +1,4 @@
-# Welcome to the ESP32-PZEM004T wiki!
+# Welcome to My ESP32-PZEM004T wiki!
 
 ## Modification TTL UART (5V to 3.3V)
 PZEM004T v3 has a serial UART that works with 5V, to allow the communication to work at 3.3V with a board such as Raspberry or ESP32 we need to perform modification welding a resistence of 1k, so with this modification the UART will work at 5V or 3.3V
@@ -6,7 +6,7 @@ PZEM004T v3 has a serial UART that works with 5V, to allow the communication to 
 ## Modification Made: the 1k resistence has been welded
 
 ## Hardware Requirements:
-* PZEM004Tv#
+* PZEM004Tv3
 * ESP32 DEVKIT
 * Jumper Wires Male-Female
 * Project Board 400 points (I recommend using 2 board)
